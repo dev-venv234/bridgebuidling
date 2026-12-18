@@ -165,6 +165,13 @@ remote.OnServerEvent:Connect(function(player, action, id)
 			else
 				announce:FireClient(player, "VIP only!", "Become a VIP to wear this.", RED)
 			end
+		elseif item.DailyDay then
+			-- Streak rewards: DailyReward hands them out, never sold
+			if owns(player, id) then
+				equip(player, id)
+			else
+				announce:FireClient(player, "Daily reward!", ("Log in %d days in a row to unlock this."):format(item.DailyDay), RED)
+			end
 		elseif item.UnlockRank then
 			-- Rank skins: earned by playing, not bought
 			if canWear(player, id) then

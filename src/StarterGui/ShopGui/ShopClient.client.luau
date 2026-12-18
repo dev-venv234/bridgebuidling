@@ -433,6 +433,8 @@ local function addRobuxCard(id, item, remote, freeInStudio, grid, order)
 				else
 					text, color = "VIP ONLY", GRAY
 				end
+			elseif item.DailyDay then
+				text, color = ("%d-DAY LOGIN STREAK"):format(item.DailyDay), GRAY
 			elseif item.UnlockRank then
 				-- Rank skins: earned by leveling up, not bought
 				if (player:GetAttribute("Rank") or 1) >= RankConfig.indexOf(item.UnlockRank) then

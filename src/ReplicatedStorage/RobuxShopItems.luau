@@ -55,6 +55,7 @@ RobuxShopItems.Order = {
 	"RedRacer", "ChromeRide", -- vehicle skins
 	"GoldenTrail", "RainbowTrail", "StarTrail", -- bridge trails
 	"VIPGold", -- free with the VIP pass
+	"SunriseTrail", "StreakBridge", -- daily login streak rewards (see DailyRewardConfig)
 	"OakBridge", "SteelBridge", "MarbleBridge", "MasterGold", -- free rank-up unlocks
 }
 
@@ -182,6 +183,25 @@ RobuxShopItems.StarTrail = {
 	Price = 99,
 	ProductId = IDS.StarTrail,
 	Color = Color3.fromRGB(255, 255, 255),
+}
+
+-- Daily streak rewards: not for sale. DailyDay = the login-streak day that gives it.
+RobuxShopItems.SunriseTrail = {
+	Title = "Sunrise Trail",
+	Kind = "BridgeTrail",
+	Description = "EARNED with a 3-day login streak: a warm sunrise ribbon.",
+	Price = 0,
+	DailyDay = 3,
+	Color = Color3.fromRGB(255, 140, 110),
+}
+
+RobuxShopItems.StreakBridge = {
+	Title = "Streak Bridge",
+	Kind = "BridgeSkin",
+	Description = "EARNED with a 7-day login streak: deep violet and teal stripes.",
+	Price = 0,
+	DailyDay = 7,
+	Color = Color3.fromRGB(150, 90, 230),
 }
 
 -- Free with the VIP pass (no separate purchase)

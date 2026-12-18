@@ -46,6 +46,8 @@ local function skinColor(skinId, slotName, baseColor)
 		return Color3.fromRGB(170, 225, 255):Lerp(baseColor, 0.25)
 	elseif skinId == "LavaBridge" then
 		return ((row % 2 == 0) and Color3.fromRGB(255, 120, 30) or Color3.fromRGB(220, 50, 20)):Lerp(baseColor, 0.2)
+	elseif skinId == "StreakBridge" then
+		return (row % 2 == 0) and Color3.fromRGB(150, 90, 230) or Color3.fromRGB(50, 200, 190)
 	elseif skinId == "VIPGold" then
 		return Color3.fromRGB(255, 200, 60):Lerp(baseColor, 0.15)
 	elseif skinId == "OakBridge" then
@@ -93,6 +95,7 @@ end
 ----------------------------------------------------------------
 local TRAIL_COLORS = {
 	GoldenTrail = ColorSequence.new(Color3.fromRGB(255, 200, 60)),
+	SunriseTrail = ColorSequence.new(Color3.fromRGB(255, 110, 140), Color3.fromRGB(255, 210, 90)),
 	StarTrail = ColorSequence.new(Color3.new(1, 1, 1), Color3.fromRGB(200, 220, 255)),
 	RainbowTrail = ColorSequence.new({
 		ColorSequenceKeypoint.new(0, Color3.fromRGB(255, 90, 90)),
