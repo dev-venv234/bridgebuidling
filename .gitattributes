@@ -1,0 +1,3 @@
+*.rbxm binary
+* text=auto eol=lf
+*.rbxm -text
